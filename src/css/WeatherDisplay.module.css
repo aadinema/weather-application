@@ -1,0 +1,47 @@
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.city {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.detail {
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.error {
+  color: #dc3545;
+  padding: 1rem;
+  border: 1px solid #f5c6cb;
+  background-color: #f8d7da;
+  border-radius: 4px;
+}
+
+.message {
+  text-align: center;
+  color: #6c757d;
+}
